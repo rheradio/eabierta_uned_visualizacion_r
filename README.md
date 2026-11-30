@@ -19,7 +19,6 @@ Se necesita R 4.4.0 o posterior.
 | `01.R`, `01_ejercicios.R` | Bloque 1: breve introducción a R y RStudio |
 | `02.R`, `02_ejercicios.R` | Bloque 2: estadística descriptiva y visualización de datos |
 | `03.R`, `03_ejercicios.R` | Bloque 3: transformación de datos |
-| `03_generacion_figuras.R` | Esquemas del Bloque 3 (datos ordenados, `pivot_longer()`, etc.) |
 | `paquetes_y_constantes/` | `paquetes.R` instala y carga los paquetes; `constantes.R` define colores, formas y `guardar_grafica()` |
 | `datasets/` | Conjuntos de datos que usan los tres bloques |
 | `graficas/` | Carpeta donde se guardan las figuras que genera el código |

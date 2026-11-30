@@ -8,8 +8,7 @@
 #
 #  Este fichero recoge el código del Bloque 3 que aparece impreso en el curso.
 #  El de los ejercicios de autoevaluación (Sección 3.10) está en
-#  03_ejercicios.R, y el que dibuja los esquemas del bloque, en
-#  03_generacion_figuras.R.
+#  03_ejercicios.R.
 #
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 #
@@ -53,8 +52,7 @@
 #                                                   habitantes y territorio
 #
 #    Figuras que se generan
-#      Ninguna. Los esquemas del bloque se dibujan en
-#      03_generacion_figuras.R.
+#      Ninguna.
 #
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
