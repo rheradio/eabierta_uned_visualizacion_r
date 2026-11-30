@@ -57,8 +57,7 @@
 #      datasets/beisbol.csv ............... Ejercicios 1.9 y 1.12
 #
 #    Ficheros que se escriben
-#      comunidades_por_superficie.csv ..... Ejercicio 1.2 (en la raíz del
-#                                           proyecto, no en datasets/)
+#      datasets/comunidades_por_superficie.csv .... Ejercicio 1.2
 #
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -146,10 +145,8 @@ comunidades_por_superficie <-
 
 ## d) Guardado del tibble en un fichero CSV -----------------------------------
 
-# El fichero se guarda en la raíz del proyecto (el directorio de trabajo), y
-# no en datasets/, para que los ficheros que genera el código no se mezclen
-# con los datos originales del curso.
-write_csv(comunidades_por_superficie, "comunidades_por_superficie.csv")
+# El fichero se guarda en la carpeta datasets/ del proyecto.
+write_csv(comunidades_por_superficie, "datasets/comunidades_por_superficie.csv")
 
 
 # Ejercicio 1.3: if frente a if/else ------------------------------------------

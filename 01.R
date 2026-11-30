@@ -61,7 +61,7 @@
 #      graficas/beisbol_ddispersion.pdf ...... Figura 1.1
 #
 #    Ficheros que se escriben
-#      beisbol_exportado.csv ................. Sección 1.16.5
+#      datasets/beisbol_exportado.csv ........ Sección 1.16.5
 #
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -580,10 +580,10 @@ estadisticas_beisbol |>
 
 ## 1.16.5 Exportación de datos con write_csv() --------------------------------
 
-# write_csv() guarda un tibble en un fichero CSV. Al no indicar ninguna
-# carpeta, el fichero se crea en el directorio de trabajo, es decir, en la
-# raíz del proyecto, y no se mezcla con los datos originales de datasets/.
-write_csv(estadisticas_beisbol, "beisbol_exportado.csv")
+# write_csv() guarda un tibble en un fichero CSV. Su segundo argumento es la
+# ruta del fichero de destino, aquí dentro de la carpeta datasets/ del
+# proyecto.
+write_csv(estadisticas_beisbol, "datasets/beisbol_exportado.csv")
 
 ## 1.16.6 Construcción de un tibble a partir de vectores ----------------------
 
